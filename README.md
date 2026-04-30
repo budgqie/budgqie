@@ -1,6 +1,6 @@
 <div align="center">
  <div align="center"> 
-art by huzz 😝😝🥵
+art by dipshit @witchberries
 </div>  
 </div>
 <div align="center">
