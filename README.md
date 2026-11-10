@@ -1,9 +1,7 @@
-<div align="center">
-   art by @naomp4_
-</div>
+
 
 <div align="center">
-    <img src="https://gcdnb.pbrd.co/images/nvljo9w3nAsx.png" alt="">
+    <img src="https://files.catbox.moe/nywwkc.png" alt="">
 </div>
 
 <div align="center">
