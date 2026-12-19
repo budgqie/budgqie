@@ -1,7 +1,7 @@
 
 
 <div align="center">
-    <img src="https://files.catbox.moe/pf2x42.webp" alt="">
+    <img src="https://files.catbox.moe/b8hx3m.webp" alt="">
 </div>
 
 <div align="center">
