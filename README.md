@@ -1,7 +1,7 @@
-i swear i'll properly decorate this one day sorry 4 da jumpscare
+i swear i'll properly decorate this one day 
 
 <div align="center">
-    <img src="https://files.catbox.moe/b8hx3m.webp" alt="">
+    <img src="https://files.catbox.moe/su6gbm.webp" alt="">
 </div>
 
 <div align="center">
